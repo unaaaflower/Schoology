@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&family=Source+Code+Pro:wght@500&display=swap");
 /* Seluruh halaman (login, guru, siswa) memakai satu file CSS ini supaya tampilan konsisten. */
 /* Schoology - gaya bersama (palet: Buttercup Sky, Dewy Blue, Sunwashed, Cloud Puff, Morning Breeze) */
 :root {
@@ -27,25 +28,26 @@ body {
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font: 15px/1.6 Nunito, system-ui, sans-serif;
+    font: 400 14px/1.6 Poppins, system-ui, sans-serif;
     min-height: 100vh
 }
 
 h1,
 h2,
 h3 {
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
     color: var(--h);
     margin: 0;
     line-height: 1.2
 }
 
 h1 {
-    font-size: 32px
+    font-size: 28px
 }
 
 h2 {
-    font-size: 21px;
+    font-size: 20px;
     margin-bottom: 10px
 }
 
@@ -76,7 +78,7 @@ header {
 }
 
 .logo {
-    font: 700 27px "Cormorant Garamond", serif;
+    font: 700 24px "Playfair Display", Georgia, serif;
     color: var(--ink)
 }
 
@@ -99,7 +101,7 @@ nav button {
     padding: 7px 12px;
     border-radius: 99px;
     cursor: pointer;
-    font-weight: 600
+    font-weight: 700
 }
 
 nav button:hover {
@@ -210,7 +212,7 @@ main {
 }
 
 .row h3 {
-    font: 600 15px Nunito;
+    font: 700 16px Poppins, system-ui, sans-serif;
     color: var(--ink)
 }
 
@@ -448,7 +450,7 @@ td select {
 }
 
 .prow code {
-    font: 14px ui-monospace, monospace
+    font: 500 13px "Source Code Pro", ui-monospace, monospace
 }
 
 .mv {
@@ -466,7 +468,8 @@ td select {
 }
 
 .auth .logo {
-    font-size: 44px;
+    font-size: 48px;
+    font-weight: 600;
     text-align: center
 }
 
@@ -505,6 +508,7 @@ td select {
     nav button {
         padding: 8px 1px;
         font-size: 10.5px;
+        font-weight: 500;
         flex: 1
     }
 
@@ -526,10 +530,23 @@ td select {
     }
 
     h1 {
-        font-size: 27px
+        font-size: 26px
     }
 
     #toast {
         bottom: calc(80px + env(safe-area-inset-bottom, 0px))
     }
+}
+
+/* timpa font lama yang ditulis langsung di file JS */
+[style*="Cormorant"] {
+    font-family: "Playfair Display", Georgia, serif !important
+}
+
+[style*="Nunito"] {
+    font-family: Poppins, system-ui, sans-serif !important
+}
+
+textarea[style*="monospace"] {
+    font: 500 13px "Source Code Pro", ui-monospace, monospace !important
 }
